@@ -1,22 +1,37 @@
 # Country-Flags-Widget
 ویجت اندرویدی برای آشنایی تدریجی با پرچم کشورهای جهان. / An Android widget for gradually learning the flags of countries.
 
+معرفی برنامه (فارسی)
+اطلس‌نما (AtlasNama) یک اپلیکیشن آفلاین اندروید همراه با ویجت قابل تنظیم صفحه اصلی است که برای آشنایی تدریجی و بی‌دردسر با پرچم کشورها، پایتخت‌ها و اطلاعات جغرافیایی ساخته شده است. ایده اصلی آن این است که کاربر در حین کارهای روزمره با گوشی، به مرور و بدون فشار ذهنی با جزئیات جغرافیای جهان آشنا شود.
 
-فارسی:
+ویژگی‌های اصلی
+ویجت هوشمند با تعویض خودکار: قابلیت تنظیم بازه زمانی تغییر خودکار پرچم و کشور روی صفحه اصلی تا در طول روز به صورت ناخودآگاه اطلاعات جدید ببینید.
 
-این برنامه اندروید با نام اطلس نما راهی ساده و سرگرم‌کننده برای آشنایی تدریجی با کشورهای جهان است. ویجت برنامه را به صفحهٔ اصلی گوشی اضافه کنید تا پرچم کشورها به‌صورت خودکار و در فاصله‌های زمانی دلخواه عوض شوند؛ همین نگاه‌های کوتاه روزمره کمک می‌کنند کم‌کم پرچم‌ها، پایتخت‌ها و اطلاعاتی از کشورهای مختلف را به خاطر بسپارید.
-در برنامه می‌توانید با کوییز دانسته‌هایتان را بسنجید و برای هر کشور اطلاعاتی مثل مساحت، جمعیت، زبان رسمی و کشورهای همسایه را ببینید. یک نقشهٔ کوچک هم موقعیت کشور را نشان می‌دهد. همچنین می‌توانید مساحت کشورها را با هم مقایسه کنید و فهرست کشورها را بر اساس معیارهایی مثل جمعیت یا مساحت مرتب کنید.
+اطلاعات جامع هر کشور: شامل پرچم، پایتخت، مساحت، جمعیت، همسایه‌ها، زبان رسمی و سایر داده‌های کلیدی.
 
-اطلس نما یادگیری جغرافیا را به بخشی کوچک و دلنشین از استفادهٔ روزمرهٔ گوشی تبدیل می‌کند.
+مینی‌مپ تعاملی و مقایسه مساحت: مشاهده موقعیت جغرافیایی کشور روی مینی‌مپ (با امکان لمس آن برای باز شدن مستقیم نقشه کشور در گوگل مپ) و مقایسه مستقیم مساحت آن با کشور دلخواه.
 
-English:
+مرتب‌سازی متنوع: امکان مرتب‌سازی فهرست کشورها بر اساس جمعیت، مساحت و معیارهای دیگر.
 
-Flag Explorer is a simple, enjoyable way to gradually discover the countries of the world. Add its widget to your home screen and choose how often the featured flag changes automatically. Those brief, everyday glimpses can help you become familiar with flags, capitals, and useful facts about countries over time.
+بخش کوییز: محک زدن اطلاعات و تثبیت یادگیری با آزمون‌های کوتاه و تعاملی.
 
-Test your knowledge with the built-in quiz, and explore country details such as area, population, official language, and neighboring countries. A mini map shows each country’s location. You can also compare the areas of different countries and sort the country list by criteria such as population or area.
+کاملاً آفلاین: دسترسی سریع به تمام اطلاعات بدون نیاز به اینترنت.
 
-Flag Explorer makes learning geography a small, rewarding part of your everyday phone use.
+App Overview (English)
+AtlasNama is an offline Android app and customizable home-screen widget designed to help you learn country flags, capitals, and core geography naturally over time. Instead of cramming, it lets you pick up geographic details passively while using your phone for everyday tasks.
 
+Key Features
+Auto-Rotating Home Widget: Set custom intervals for the widget flag and country to update automatically so you absorb new facts throughout your daily routine.
+
+Rich Country Profiles: View flags, capitals, land area, population, neighboring countries, official languages, and more.
+
+Interactive Mini-Map & Area Comparison: Locate countries on a mini-map—tap it to open that country's map directly in Google Maps—and compare any country's area directly against a target country of your choice.
+
+Flexible Sorting: Sort countries by population, area, and additional criteria for quick browsing.
+
+Built-In Quiz Mode: Test your recall and reinforce what you have picked up with interactive quizzes.
+
+Offline-First: Smooth, instant access to geographic data without an active internet connection.
 
 ## تصاویر برنامه و ویجت
 
