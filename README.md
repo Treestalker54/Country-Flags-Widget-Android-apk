@@ -1,5 +1,23 @@
 # Country-Flags-Widget
 ویجت اندرویدی برای آشنایی تدریجی با پرچم کشورهای جهان. / An Android widget for gradually learning the flags of countries.
+
+
+فارسی:
+
+این برنامه اندروید با نام اطلس نما راهی ساده و سرگرم‌کننده برای آشنایی تدریجی با کشورهای جهان است. ویجت برنامه را به صفحهٔ اصلی گوشی اضافه کنید تا پرچم کشورها به‌صورت خودکار و در فاصله‌های زمانی دلخواه عوض شوند؛ همین نگاه‌های کوتاه روزمره کمک می‌کنند کم‌کم پرچم‌ها، پایتخت‌ها و اطلاعاتی از کشورهای مختلف را به خاطر بسپارید.
+در برنامه می‌توانید با کوییز دانسته‌هایتان را بسنجید و برای هر کشور اطلاعاتی مثل مساحت، جمعیت، زبان رسمی و کشورهای همسایه را ببینید. یک نقشهٔ کوچک هم موقعیت کشور را نشان می‌دهد. همچنین می‌توانید مساحت کشورها را با هم مقایسه کنید و فهرست کشورها را بر اساس معیارهایی مثل جمعیت یا مساحت مرتب کنید.
+
+اطلس نما یادگیری جغرافیا را به بخشی کوچک و دلنشین از استفادهٔ روزمرهٔ گوشی تبدیل می‌کند.
+
+English:
+
+Flag Explorer is a simple, enjoyable way to gradually discover the countries of the world. Add its widget to your home screen and choose how often the featured flag changes automatically. Those brief, everyday glimpses can help you become familiar with flags, capitals, and useful facts about countries over time.
+
+Test your knowledge with the built-in quiz, and explore country details such as area, population, official language, and neighboring countries. A mini map shows each country’s location. You can also compare the areas of different countries and sort the country list by criteria such as population or area.
+
+Flag Explorer makes learning geography a small, rewarding part of your everyday phone use.
+
+
 ## تصاویر برنامه و ویجت
 
 ### ویجت‌های صفحه اصلی (Home Screen Widgets)
