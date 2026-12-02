@@ -1,4 +1,4 @@
-# Country-Flags-Widget
+# Country-Flags-Widget-Android-apk
 ویجت اندرویدی برای آشنایی تدریجی با پرچم کشورهای جهان. / An Android widget for gradually learning the flags of countries.
 
 معرفی برنامه (فارسی)
