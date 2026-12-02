@@ -2,6 +2,7 @@
 ویجت اندرویدی برای آشنایی تدریجی با پرچم کشورهای جهان. / An Android widget for gradually learning the flags of countries.
 
 معرفی برنامه (فارسی)
+
 اطلس‌نما (AtlasNama) یک اپلیکیشن آفلاین اندروید همراه با ویجت قابل تنظیم صفحه اصلی است که برای آشنایی تدریجی و بی‌دردسر با پرچم کشورها، پایتخت‌ها و اطلاعات جغرافیایی ساخته شده است. ایده اصلی آن این است که کاربر در حین کارهای روزمره با گوشی، به مرور و بدون فشار ذهنی با جزئیات جغرافیای جهان آشنا شود.
 
 ویژگی‌های اصلی
@@ -18,6 +19,7 @@
 کاملاً آفلاین: دسترسی سریع به تمام اطلاعات بدون نیاز به اینترنت.
 
 App Overview (English)
+
 AtlasNama is an offline Android app and customizable home-screen widget designed to help you learn country flags, capitals, and core geography naturally over time. Instead of cramming, it lets you pick up geographic details passively while using your phone for everyday tasks.
 
 Key Features
